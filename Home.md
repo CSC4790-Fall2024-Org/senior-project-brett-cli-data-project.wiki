@@ -21,6 +21,14 @@ Overall, I made more progress than I thought I would on the UI piece, but I stil
 
 ## Sep 15 - Sep 21
 
+This past week mostly consisted of getting one data ingestion script completed. I used the simple salesforce API, which I am somewhat familiar with from using it an internship. Part of this was creating a development sandbox site on Salesforce and setting up some fake data in a report that I could pull down. The script is by no means finished, but I wanted to at least get the workflow started for future development. I also started on the Monday.com integration, but I might focus on Salesforce for now, just to simplify the process, then go back and add other data sources later.
+
+I also spent a lot of time researching how to set up the data lake for the application. The big question that I had was how I would create the querying service for the files that I was storing. I considered a couple of options; there was writing one myself, which requires complex system-level programming. This is the most interesting, but I'm concerned about the amount of time this could take, which means the rest of my project might suffer. There are other tools that are set up for what I am trying to do, but I think I have settled on Duck DB. This is a query engine/database that is built for analytical purposes and workloads. It is also set up for local deployments but can also hit external endpoints in AWS S3 or GCP cloud storage. This db will allow me to query files in my local filesystem like a database using SQL. I have to figure out how to do the ETL and find schemas.
+
+Next week, I plan on fine-tuning the Salesforce ingestion script and trying to find a way to connect it to my CLI. I also want to get a plan for how I am going to implement Duck DB in my application.
+
+
+
 ## Sep 22 - Sep 28
 
 ## Sep 29 - Oct 5
