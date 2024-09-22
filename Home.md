@@ -17,7 +17,8 @@ There are a few things that I am working out right now, like when I add a pipeli
 
 Overall, I made more progress than I thought I would on the UI piece, but I still have a long way to go to get it looking and functioning like I want.
 
-
+jdob: ✅ 
+* As for the name, my team jokes that it's one of the hardest parts of the industry. I've seen some really crap ones; Pipeterm is actually kinda cool.
 
 ## Sep 15 - Sep 21
 
@@ -27,7 +28,7 @@ I also spent a lot of time researching how to set up the data lake for the appli
 
 Next week, I plan on fine-tuning the Salesforce ingestion script and trying to find a way to connect it to my CLI. I also want to get a plan for how I am going to implement Duck DB in my application.
 
-
+jdob: ✅ 
 
 ## Sep 22 - Sep 28
 
