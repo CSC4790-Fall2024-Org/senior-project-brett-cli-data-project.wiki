@@ -32,6 +32,14 @@ jdob: ✅
 
 ## Sep 22 - Sep 28
 
+This week was basically more researching on how I was going to implement the Querying part of my project. I was doing some work with DuckDB and think I will definitely be able to get this to work, so I think what I might do is try to get the duckDB process implemented first, then if I have time, try to see what it would be to implement my own query engine. There is some decently low level stuff you need to do to accomplish this, but it could give me a reason to learn Zig, as I know there are some new database tools written in this language. 
+
+In addition to what I said above, I did some fine tuning to the frontend CLI of the application, I fixed a bug with executing the python script within the cli, where it would cause some of the components of the CLI to get shifted around the view of the terminal. I also added a a new progress bar when calling the Python script. It looks like this:
+<img width="474" alt="Screenshot 2024-09-28 at 7 03 48 AM" src="https://github.com/user-attachments/assets/1eb75013-42a1-4888-b765-2008480fd2b9">
+
+This next week I really need to focus on the data lake part of this application, that is getting the data loaded into a directory that we can query from and setting up the query editor within the CLI, hopefully using duckDB. Also have to start look at writing the connection to the BI tools such as tableau.
+
+
 ## Sep 29 - Oct 5
 
 ## Oct 6 - Oct 12
