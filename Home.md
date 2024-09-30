@@ -43,6 +43,7 @@ In addition to what I said above, I did some fine tuning to the frontend CLI of 
 
 This next week I really need to focus on the data lake part of this application, that is getting the data loaded into a directory that we can query from and setting up the query editor within the CLI, hopefully using duckDB. Also have to start look at writing the connection to the BI tools such as tableau.
 
+jdob: ✅ 
 
 ## Sep 29 - Oct 5
 
