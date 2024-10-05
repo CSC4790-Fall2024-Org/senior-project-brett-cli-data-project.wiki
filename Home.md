@@ -47,6 +47,20 @@ jdob: ✅
 
 ## Sep 29 - Oct 5
 
+This week, I was able to make a lot of progress on the application. The main thing I was able to accomplish was to enabling the duck db integration to do live queries within the CLI. An example of the query can be seen below:
+
+
+
+<img width="1763" alt="Screenshot 2024-10-04 at 10 32 40 PM" src="https://github.com/user-attachments/assets/42c99df4-32f4-4597-abad-df517e9332db">
+
+
+This is an example of the query output using a SQL editor inside of the cli. To accomplish this I first set up a data lake that is created in the users ~/.local/share directory; from there depending on what service you selected in the create pipeline tab, it will define a new datalake for the service that you select, and all future ingestions from the service, will add another csv to that directory with its timestamp as part of the file name, so all of these combined csv files can be queried inside of the cli as one big table.
+
+In addition to the SQL functionality that I added, I cleaned up the codebase and the cli in general. I changed the tui to take up the entire terminal window when it is running and did some centering, so everything looks a little better. I also broke the code into different files for each component of the bubble tea framework. This makes it a lot easier to work on. I thoroughly enjoyed how it can be broken out into packages and compile everything in that package, even when they are in different files. This is the first time that I kind of broke away from OOP fundamentals, and it was honestly quite enlightening. The fact that I could organize code in different files and not use classes, seems intuitive and efficient.
+
+
+Overall, I made good progress getting where I want to go. I am running into some trouble that I have to figure out. The SQL editor needs some escape logic where I can refresh an editing window for the SQL, as right now, I kind of get stuck after I write a query and execute it. I also will need to add a more comprehensive editor. I wonder if there is a way I can embed a vim session in my window so that you can have a more natural SQL experience. This coming week I also want to work on more data connectors, and figure out a way for the user to bring their own data rather than relying on prebuilt data ingestions. Once this is done I need to start on the pipeline functionality and have a way to view the health of the pipeline. 
+
 ## Oct 6 - Oct 12
 
 ## Oct 13 - Oct 19
