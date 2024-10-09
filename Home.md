@@ -61,6 +61,8 @@ In addition to the SQL functionality that I added, I cleaned up the codebase and
 
 Overall, I made good progress getting where I want to go. I am running into some trouble that I have to figure out. The SQL editor needs some escape logic where I can refresh an editing window for the SQL, as right now, I kind of get stuck after I write a query and execute it. I also will need to add a more comprehensive editor. I wonder if there is a way I can embed a vim session in my window so that you can have a more natural SQL experience. This coming week I also want to work on more data connectors, and figure out a way for the user to bring their own data rather than relying on prebuilt data ingestions. Once this is done I need to start on the pipeline functionality and have a way to view the health of the pipeline. 
 
+jdob: ✅ 
+
 ## Oct 6 - Oct 12
 
 ## Oct 13 - Oct 19
