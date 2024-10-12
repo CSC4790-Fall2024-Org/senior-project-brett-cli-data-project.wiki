@@ -65,6 +65,10 @@ jdob: ✅
 
 ## Oct 6 - Oct 12
 
+This week, I spent some time fine-tuning some of the parts of the applications. Specifically, I wanted to change the way text is rendered on the screen. Before, I was basically doing a string builder that would append characters onto the input string based on keypresses received from the Bubbletea app. This worked but was not an efficient way to edit text as you could not jump around characters. To solve this, I used a charm tool that allowed you to create text inputs or text areas for longer inputs. I got the text area working for the SQL query, which is a much nicer way to edit text. There are some things that I want to improve on, but overall, I am pretty happy with how it turned out. 
+
+Other than that, I cleaned up the repo to make the project easier to develop. I wrote two quick bash scripts that allow you to develop using live changes on the application. It worked somewhat well, but it was still better than relaunching the cli everytime I changed something. Overall this week mainly was quality of life improvements. This next week I want to start on the byod functionality and also start working on visualization connectors.
+
 ## Oct 13 - Oct 19
 
 Fall Break, no status needed
