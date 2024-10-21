@@ -69,6 +69,8 @@ This week, I spent some time fine-tuning some of the parts of the applications. 
 
 Other than that, I cleaned up the repo to make the project easier to develop. I wrote two quick bash scripts that allow you to develop using live changes on the application. It worked somewhat well, but it was still better than relaunching the cli everytime I changed something. Overall this week mainly was quality of life improvements. This next week I want to start on the byod functionality and also start working on visualization connectors.
 
+jdob: ✅ 
+
 ## Oct 13 - Oct 19
 
 Fall Break, no status needed
