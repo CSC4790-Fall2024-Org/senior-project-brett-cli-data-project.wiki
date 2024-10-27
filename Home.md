@@ -77,6 +77,9 @@ Fall Break, no status needed
 
 ## Oct 20 - Oct 26
 
+This week, I honestly was not able to get much done as I was sick most of the week. However, I did try to mess around with some small tweaks that need to be fixed. I still had some control flow issues where certain screens would cause problems navigating to other screens. For example, when I was in the query editor, pressing the ESC key would cause the entire program to exit when I needed it to go back to the data-lake select page to query other data lakes. There were other similar problems across the app that I started working to fix, and I think it will make it more stable in general. I also started to fix the Query editor, where the window can cause strange artifacts from the terminal to get left on the screen. I am still working on it, but I definitely want to get this completely fixed before the end of the project to make it more presentable. 
+
+Going on to next week and the rest of this sprint, I want to get the query editor completely fixed, but I also want to get the rest of the project closer to the finish line. This will include setting up the end of the pipeline, where we are able to connect the data to third party tools. I also want to really work on the Bring Your Own Data functionality because if this actually gets used, I don't think the few native connectors will be good enough for the complex workflows people face. They will need a way to upload their own ingestion scripts, with a set of rules that will allow this tool to work for it and manage their pipelines. Once this is all in place, I do want to release this app, that will be downloadable with package managers. If not at least make it easy to clone the repo and run the go executeable.
 ## Oct 27 - Nov 2
 
 ## Nov 3 - Nov 9
