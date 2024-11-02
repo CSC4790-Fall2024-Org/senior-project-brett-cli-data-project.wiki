@@ -85,6 +85,12 @@ jdob: ✅
 
 ## Oct 27 - Nov 2
 
+This week I was able to get my first draft of the "bring your own data functionality". This was accomplished with some Python that will take a Python file path as an argument and parse the files based on a set of rules. All the script has to have is an "ingest_data" function that will return a pandas dataframe. From this my script will execute that function get the data frame and store it in the defined data lake. I then have a new feature on the front end that will accept user input of the absolute path to their specific script file, and they can format it however they would like from there. 
+
+There were small blockers to getting this done. The Python part was not hard, but the front-end piece of formatting the UI took several hours to get working. Dealing with text input in Bubble Tea is never trivial, and it was difficult to get it working for this use case and pass the path strings around the application to get it working how I wanted. 
+
+Next week, I want to clean up some of the UI pieces for this new feature and start making the SQL functionality more robust. In addition, I want to get started on the piece that will connect the data lake to external tools for visualization.
+
 ## Nov 3 - Nov 9
 
 ## Nov 10 - Nov 16
