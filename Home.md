@@ -91,9 +91,13 @@ There were small blockers to getting this done. The Python part was not hard, bu
 
 Next week, I want to clean up some of the UI pieces for this new feature and start making the SQL functionality more robust. In addition, I want to get started on the piece that will connect the data lake to external tools for visualization.
 
+jdob: ✅ 
+
 ## Nov 3 - Nov 9
 
 This week I did some cleanup to take out some leftover stuff that I was trying in the beginning that I am not longer using. Other than that I did not get to much more done. but this next week I want to work on the SQL editor more to make the workflow better and more intuitive. After that, hopefully get started on Dashboard connections to get a way to visualize the data in the data lake.
+
+jdob: ✅ 
 
 ## Nov 10 - Nov 16
 
