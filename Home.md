@@ -105,7 +105,7 @@ This week, I primarily focused on getting the connections set up to external sou
 
 So what I did was build REST API that can query the data lake from various endpoints. I built this API using the FastAPI framework and have three different endpoints to hit, which return queries from your local database. Next week, I want to keep refining the API and add more endpoints to make it more complete, then have a way to interface with this API inside of the TUI so the user can control the data pipelines via the API inside of the pipeterm application.
 
-
+jdob: ✅ 
 
 ## Nov 17 - Nov 23
 
