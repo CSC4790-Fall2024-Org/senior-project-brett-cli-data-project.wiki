@@ -109,6 +109,12 @@ jdob: ✅
 
 ## Nov 17 - Nov 23
 
+This week, I primarily did not get a lot of coding done, but was researching how to connect the API to other tools. I was trying the API against Grafana, using a custom data connector, and was running into some issues getting the API to take and was getting nondescriptive errors from Grafana. I am unsure at this point if it is a problem with the Grafana connector or my API. I have been testing the API against Postman, which does work, so I am thinking it could be something with Grafana and their API connector. I was looking at the github issues and it does seem like other people are having the same probelem, so still have to do some research what is going on. 
+
+
+If I can't get it to work, I will have to find a way to connect to other tools. Other than that, this next week, I will focus on integrating the API within Pipeterm so I can manage the data pipelines inside the application. Overall, I think my project will be in good shape to present soon; I just have some fine-tuning to do. I also want to containerize the application so I can release it to a package manager for download.
+
+
 ## Nov 24 - Nov 30
 
 Thanksgiving Break, no status needed
