@@ -114,6 +114,7 @@ This week, I primarily did not get a lot of coding done, but was researching how
 
 If I can't get it to work, I will have to find a way to connect to other tools. Other than that, this next week, I will focus on integrating the API within Pipeterm so I can manage the data pipelines inside the application. Overall, I think my project will be in good shape to present soon; I just have some fine-tuning to do. I also want to containerize the application so I can release it to a package manager for download.
 
+jdob: ✅ 
 
 ## Nov 24 - Nov 30
 
